@@ -1,0 +1,17 @@
+[2026-12-02T10:56:50.359659] [AOP - LOG BAŞLANGIÇ] Metot: loadIrisData
+[2026-12-02T10:56:50.361001] [AOP - LOG BİTİŞ] Metot tamamlandı: loadIrisData
+[2026-12-02T10:56:50.363641] [AOP - ZAMANLAMA] Metot: loadIrisData           | Süre:    1,606 ms | Bellek Farkı:   0,00 KB
+[2026-12-02T10:56:50.363796] [AOP - LOG BAŞLANGIÇ] Metot: printDatasetSummary
+[2026-12-02T10:56:50.364585] [AOP - LOG BİTİŞ] Metot tamamlandı: printDatasetSummary
+[2026-12-02T10:56:50.364688] [AOP - ZAMANLAMA] Metot: printDatasetSummary    | Süre:    0,854 ms | Bellek Farkı: 830,39 KB
+[2026-12-02T10:56:50.364786] [AOP - LOG BAŞLANGIÇ] Metot: standardizeFeatures
+[2026-12-02T10:56:50.365591] [AOP - DOĞRULAMA] Veri seti kontrol ediliyor...
+[2026-12-02T10:56:50.365696] [AOP - DOĞRULAMA] Başarılı. Doğrulanan kayıt sayısı: 150
+[2026-12-02T10:56:50.372617] [AOP - LOG BİTİŞ] Metot tamamlandı: standardizeFeatures
+[2026-12-02T10:56:50.372760] [AOP - ZAMANLAMA] Metot: standardizeFeatures    | Süre:    7,933 ms | Bellek Farkı: 1219,61 KB
+[2026-12-02T10:56:50.372908] [AOP - LOG BAŞLANGIÇ] Metot: performPca
+[2026-12-02T10:56:50.380301] [AOP - LOG BİTİŞ] Metot tamamlandı: performPca
+[2026-12-02T10:56:50.380424] [AOP - ZAMANLAMA] Metot: performPca             | Süre:    7,484 ms | Bellek Farkı: 815,56 KB
+[2026-12-02T10:56:50.380541] [AOP - LOG BAŞLANGIÇ] Metot: visualizePca
+[2026-12-02T10:56:52.900333] [AOP - LOG BİTİŞ] Metot tamamlandı: visualizePca
+[2026-12-02T10:56:52.900523] [AOP - ZAMANLAMA] Metot: visualizePca           | Süre: 2519,900 ms | Bellek Farkı:   0,00 KB
